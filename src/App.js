@@ -5,7 +5,8 @@ import RegisterForm from './RegesterForm';
 function App() {
   return (
    <div>
-    <RegisterForm></RegisterForm>
+    <Hello></Hello>
+
    </div>
   );
 }
